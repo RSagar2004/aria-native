@@ -1,0 +1,4 @@
+. filter=lfs diff=lfs merge=lfs -text
+aria-v2-py311.tar.gz filter=lfs diff=lfs merge=lfs -text
+frontend-node_modules.zip filter=lfs diff=lfs merge=lfs -text
+*.exe filter=lfs diff=lfs merge=lfs -text
